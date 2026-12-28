@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS в Telegram</string>
+    <string name="intro">После включения разрешённые входящие SMS вместе с именем отправителя, временем и SIM (если известна) будут уходить в подтверждённый личный чат. Остановить пересылку можно здесь или через уведомление. Уже принятый запрос отозвать нельзя. Копия сообщения останется в Telegram.</string>
+    <string name="bot_setup">Создайте отдельного бота в @BotFather командой /newbot. Вставьте токен и проверьте бота.</string>
+    <string name="token">Токен бота</string>
+    <string name="verify_bot">Проверить Telegram</string>
+    <string name="help">Справка</string>
+    <string name="proxy_settings">Настройки WEB-прокси</string>
+    <string name="direct_connection">Перейти на прямое подключение</string>
+    <string name="auto_delete">Удалять пересланные SMS через 24 часа</string>
+    <string name="cleanup_chat">Очистить известные сообщения за 48 часов</string>
+    <string name="recent_senders">Последние отправители</string>
+    <string name="allowed_senders">Разрешённые отправители</string>
+    <string name="blocked_senders">Запрещённые отправители</string>
+    <string name="disclaimer">Используйте приложение на свой страх и риск. Приложение предоставляется без гарантий.</string>
+    <string name="proxy_check">Проверить и включить WEB-прокси</string>
+    <string name="proxy_instructions">Вставьте полную ссылку WEB-прокси из Telegram. api_id и api_hash возьмите на my.telegram.org в разделе API development tools.</string>
+    <string name="proxy_address">Ссылка WEB-прокси</string>
+    <string name="proxy_api_id">api_id</string>
+    <string name="proxy_api_hash">api_hash</string>
+    <string name="link">Создать ссылку привязки</string>
+    <string name="copy_link">Скопировать ссылку для другого устройства</string>
+    <string name="check_link">Проверить результат привязки</string>
+    <string name="send_test">Отправить проверочную фразу</string>
+    <string name="phrase">Фраза из Telegram</string>
+    <string name="confirm">Подтвердить чат</string>
+    <string name="all_senders">От любых отправителей</string>
+    <string name="filter_intro">Выберите отправителей и тип SMS. Распознавание кодов доступа может ошибаться. Копии пересланных SMS останутся в Telegram.</string>
+    <string name="content_ordinary">Обычные SMS</string>
+    <string name="content_codes">Только распознанные коды</string>
+    <string name="content_all">Все SMS</string>
+    <string name="allowlist">Отправители, по одному на строку</string>
+    <string name="filter_sender">Отправитель для проверки</string>
+    <string name="filter_text">Текст примера</string>
+    <string name="save_filter">Сохранить фильтр</string>
+    <string name="check_filter">Проверить пример без отправки</string>
+    <string name="ask_sms">Разрешить приём SMS</string>
+    <string name="ask_notifications">Разрешить уведомления</string>
+    <string name="forwarding">Пересылать SMS</string>
+    <string name="retry">Повторить</string>
+    <string name="clear">Очистить очередь</string>
+    <string name="unlink">Отвязать бота</string>
+    <string name="stop">Остановить</string>
+    <string name="active">Пересылка SMS включена</string>
+    <string name="stopped">Пересылка выключена</string>
+</resources>

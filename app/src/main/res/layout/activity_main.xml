@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textSize="28sp" android:textStyle="bold"
+            android:paddingTop="8dp" android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp" android:textStyle="bold" android:accessibilityLiveRegion="polite"
+            android:paddingTop="8dp" android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/summary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="15sp" android:accessibilityLiveRegion="polite"
+            android:paddingTop="8dp" android:paddingBottom="8dp" />
+
+        <Switch
+            android:id="@+id/forwarding"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/forwarding" />
+
+        <Button
+            android:id="@+id/ask_sms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/ask_sms" />
+
+        <Button
+            android:id="@+id/ask_notifications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/ask_notifications" />
+
+        <Button
+            android:id="@+id/intro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/help" />
+
+        <EditText
+            android:id="@+id/token"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/token"
+            android:inputType="textPassword" android:maxLines="1" android:importantForAutofill="no" android:saveEnabled="false" />
+
+        <Button
+            android:id="@+id/verify_bot"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/verify_bot" />
+
+        <Button
+            android:id="@+id/direct_connection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/direct_connection" />
+
+        <Button
+            android:id="@+id/proxy_check"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/proxy_check" />
+        <Button
+            android:id="@+id/proxy_settings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/proxy_settings" />
+
+        <CheckBox
+            android:id="@+id/auto_delete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/auto_delete" />
+
+        <Button
+            android:id="@+id/cleanup_chat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cleanup_chat" />
+
+        <Button
+            android:id="@+id/link"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/link" />
+
+        <Button
+            android:id="@+id/copy_link"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/copy_link" />
+
+        <Button
+            android:id="@+id/check_link"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/check_link" />
+
+        <Button
+            android:id="@+id/test_phrase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/send_test" />
+
+        <EditText
+            android:id="@+id/phrase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/phrase"
+            android:inputType="text" android:importantForAutofill="no" android:saveEnabled="false" />
+
+        <Button
+            android:id="@+id/confirm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/confirm" />
+
+        <TextView
+            android:id="@+id/feedback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityLiveRegion="polite" android:textStyle="bold"
+            android:paddingTop="8dp" android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/filter_intro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/filter_intro"
+            android:paddingTop="8dp" android:paddingBottom="8dp" />
+
+        <CheckBox
+            android:id="@+id/all"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/all_senders" />
+
+        <Button
+            android:id="@+id/recent_senders"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/recent_senders" />
+
+        <Button
+            android:id="@+id/allowed_senders"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/allowed_senders" />
+
+        <Button
+            android:id="@+id/blocked_senders"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/blocked_senders" />
+
+        <RadioGroup
+            android:id="@+id/sms_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/content_ordinary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/content_ordinary" />
+
+            <RadioButton
+                android:id="@+id/content_codes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/content_codes" />
+
+            <RadioButton
+                android:id="@+id/content_all"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/content_all" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/save_filter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/save_filter" />
+
+        <EditText
+            android:id="@+id/filter_sender"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/filter_sender"
+            android:inputType="text" android:importantForAutofill="no" android:saveEnabled="false" />
+
+        <EditText
+            android:id="@+id/filter_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/filter_text"
+            android:inputType="textMultiLine" android:importantForAutofill="no" android:saveEnabled="false" />
+
+        <Button
+            android:id="@+id/check_filter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/check_filter" />
+
+        <TextView
+            android:id="@+id/filter_feedback"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityLiveRegion="polite"
+            android:paddingTop="8dp" android:paddingBottom="8dp" />
+
+        <Button
+            android:id="@+id/retry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/retry" />
+
+        <Button
+            android:id="@+id/clear"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/clear" />
+
+        <Button
+            android:id="@+id/unlink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/unlink" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="12dp"
+            android:text="@string/disclaimer" />
+
+    </LinearLayout>
+</ScrollView>

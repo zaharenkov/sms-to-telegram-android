@@ -1,0 +1,28 @@
+Third-party components retain their original licenses.
+
+TDLib and its Java bindings, distributed by tdlib-android as core 0.1.7
+Boost Software License 1.0 (BSL-1.0)
+https://github.com/tdlib/td
+https://github.com/AkashPriyadarshii/tdlib-android
+https://www.boost.org/LICENSE_1_0.txt
+
+OpenSSL 3.5.9, included in the TDLib Android binary
+Copyright The OpenSSL Project Authors
+Apache License 2.0 (Apache-2.0)
+https://openssl-library.org/source/license/
+
+Android NDK C++ runtime used by the TDLib binary
+Apache License 2.0 with LLVM exceptions
+https://llvm.org/LICENSE.txt
+
+AndroidX libraries (including WorkManager and WebKit), Kotlin, kotlinx.coroutines,
+JetBrains Annotations, Guava ListenableFuture and JSpecify use Apache License 2.0.
+https://source.android.com/docs/setup/about/licenses
+https://github.com/JetBrains/kotlin/blob/master/license/LICENSE.txt
+https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt
+https://github.com/JetBrains/java-annotations
+https://github.com/google/guava/blob/master/LICENSE
+https://github.com/jspecify/jspecify/blob/main/LICENSE
+
+The Gradle Wrapper shipped with the source also uses Apache License 2.0.
+See Apache-2.0.txt in this directory for the full license text.
